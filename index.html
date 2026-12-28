@@ -37,7 +37,6 @@
   .marca{position:absolute;opacity:.05;pointer-events:none;color:#0E8388;z-index:0}
   .ic{flex:none;display:inline-block;vertical-align:middle}
   .emoji-gift{flex:none;display:inline-block;line-height:1;font-size:15px}
-  .emoji-check{flex:none;display:inline-block;line-height:1;font-size:18px}
   h1,h2,h3,h4,p,ul{margin:0}
   ul{list-style:none;padding:0}
   a{text-decoration:none}
@@ -108,7 +107,6 @@
   .slide-thumb{position:relative;width:280px;aspect-ratio:16/9;flex:none;border-radius:12px;overflow:hidden;background:#f3f4f6}
   .slide-thumb img{width:100%;height:100%;object-fit:cover;display:block;border-radius:14px;border:2px solid rgba(242,166,90,.55);box-shadow:0 14px 30px -12px rgba(11,58,61,.35)}
   .gallery-pill{display:inline-flex;align-items:center;gap:8px;background:rgba(14,131,136,.08);color:#0E8388;border:1.5px solid rgba(14,131,136,.35);padding:7px 14px;border-radius:999px;font-weight:800;font-size:13.5px;line-height:1.2;box-shadow:0 1px 2px rgba(0,0,0,.05)}
-  .gallery-pill .gold{color:#F2A65A}
 
   /* CTA do meio */
   .dark-section{position:relative;background:radial-gradient(120% 90% at 15% 0%,rgba(232,199,102,.16),transparent 55%),linear-gradient(135deg,#0B3A3D,#0A6367 55%,#0E8388);text-align:center;color:#fff;overflow:hidden}
@@ -389,7 +387,7 @@
       </div>
       <div class="guarantee-body">
         <h4>Risco Zero</h4>
-        <p>Se você não achar que este material economizou seu tempo e melhorou suas aulas, basta enviar um e-mail que em até 7 dias estornamos 100% do seu dinheiro, sem perguntas.</p>
+        <p>Se você não achar que este material economizou seu tempo e melhorou suas aulas, basta enviar um e-mail em até 7 dias estornamos 100% do seu dinheiro, sem perguntas.</p>
         <div class="guarantee-chips">
           <span class="g-chip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>REEMBOLSO TOTAL</span>
           <span class="g-chip"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg>PROCESSO RÁPIDO</span>
@@ -452,7 +450,9 @@
   <div class="upsell-card" role="dialog" aria-modal="true" aria-labelledby="upsell-title">
     <div class="upsell-head">
       <button type="button" id="upsell-close" aria-label="Fechar"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
-      <h3 id="upsell-title" style="justify-content:center;text-align:center"><span>ESPERE!</span></h3>
+      <h3 id="upsell-title">
+        <span>ESPERE!</span><br><span>Vai começar 2027 sem esses bônus?</span>
+      </h3>
     </div>
     <div class="upsell-body">
       <div class="dz-pop-box">
@@ -558,10 +558,7 @@
   .upsell-head{background:#0E8388;color:#fff;padding:14px 16px;text-align:center;position:relative;display:flex;flex-direction:column;align-items:center}
   #upsell-close{position:absolute;top:12px;right:12px;color:rgba(255,255,255,.8);background:rgba(255,255,255,.1);border:0;border-radius:999px;padding:6px;cursor:pointer;display:flex;min-height:32px;min-width:32px;align-items:center;justify-content:center}
   #upsell-close:hover{color:#fff;background:rgba(255,255,255,.2)}
-  .upsell-gift .emoji-gift{font-size:22px}
-  .upsell-head h3 .emoji-gift{font-size:19px}
-  .upsell-gift{width:36px;height:36px;font-size:20px;line-height:1;background:rgba(255,255,255,.2);border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:6px;box-shadow:inset 0 2px 4px rgba(0,0,0,.12)}
-  .upsell-head h3{font-size:16px;font-weight:800;letter-spacing:-.01em;display:flex;align-items:center;gap:6px;justify-content:center;line-height:1.35}
+  .upsell-head h3{font-size:16px;font-weight:800;letter-spacing:-.01em;text-align:center;line-height:1.35}
   .upsell-body{padding:16px;display:flex;flex-direction:column;gap:12px}
   .dz-pop-box{text-align:center;border-radius:14px;padding:12px 12px;background:rgba(14,131,136,.1);border:1px solid rgba(14,131,136,.35)}
   .dz-pop-box p{margin:0}
@@ -723,7 +720,6 @@
     .plan-list{gap:5px;margin-bottom:8px}
     #plan-complete-card .plan-list{gap:5px!important;margin-bottom:8px!important}
     .plan-list li{font-size:13px;line-height:1.28;gap:9px}
-    .plan-list li .emoji-check{font-size:16px}
     .plan-list li .ic{width:18px;height:18px}
     .plan-excl{margin-bottom:9px}
     .plan-excl .lbl{font-size:10.5px;margin-bottom:5px;line-height:1.3}
