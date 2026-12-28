@@ -177,11 +177,12 @@
   .best-tag{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:#0E8388;color:#fff;font-size:11px;font-weight:900;letter-spacing:.05em;padding:6px 16px;border-radius:999px;text-transform:uppercase;display:flex;align-items:center;gap:6px;box-shadow:0 4px 6px rgba(0,0,0,.1);white-space:nowrap;z-index:3}
   .best-tag .ic{color:#fde047;fill:#fde047}
   .plan-bonus-box{background:rgba(14,131,136,.1);border:1px solid rgba(14,131,136,.2);border-radius:16px;padding:16px 20px;text-align:left;margin-bottom:24px;display:flex;flex-direction:column;gap:12px}
-  .plan-bonus-box .lbl{font-size:12px;font-weight:900;color:#0E8388;text-transform:uppercase;letter-spacing:.02em;display:flex;align-items:center;gap:6px}
+  .plan-bonus-box .lbl{font-size:13.5px;font-weight:900;color:#0E8388;text-transform:uppercase;letter-spacing:.02em;display:flex;align-items:center;gap:7px}
+  .plan-bonus-box .lbl .emoji-gift{font-size:19px}
   .plan-bonus-box .lbl .bonus-old{color:#dc2626;text-decoration:line-through;text-decoration-thickness:2px}
   .plan-bonus-box .lbl .bonus-free{color:#16A34A}
-  .plan-bonus-item{background:#fff;border-radius:16px;padding:12px 14px;box-shadow:0 1px 2px rgba(0,0,0,.04);border:1px solid rgba(243,244,246,.8);display:flex;align-items:center;gap:14px;font-weight:700;font-size:13px;line-height:1.35;color:#1f2937}
-  .dz-ic-wrap{width:72px;height:72px;flex:none;border-radius:999px;display:block;overflow:hidden;background:#fff;border:3px solid #22C55E;box-shadow:0 0 0 3px #F2A65A,0 6px 14px rgba(22,163,74,.35);box-sizing:border-box}
+  .plan-bonus-item{background:#fff;border-radius:16px;padding:14px 16px;box-shadow:0 1px 2px rgba(0,0,0,.04);border:1px solid rgba(243,244,246,.8);display:flex;align-items:center;gap:16px;font-weight:700;font-size:14.5px;line-height:1.35;color:#1f2937}
+  .dz-ic-wrap{width:80px;height:80px;flex:none;border-radius:999px;display:block;overflow:hidden;background:#fff;border:3px solid #22C55E;box-shadow:0 0 0 3px #F2A65A,0 6px 14px rgba(22,163,74,.35);box-sizing:border-box}
   .dz-ic-wrap img{width:100%;height:100%;object-fit:contain;display:block;background:#fff}
 </style>
 </head>
@@ -344,8 +345,6 @@
           <div class="plan-div"></div>
           <ul class="plan-list plan-incl" style="gap:14px;margin-bottom:24px">
             <li class="strong"><span class="emoji-check" aria-hidden="true">✅</span><span>+300 Slides de Biologia + Todos os Bônus Exclusivos!</span></li>
-            <li><span class="emoji-check" aria-hidden="true">✅</span><span>Prontos para projetar e 100% editáveis</span></li>
-            <li><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12c-2-2.67-4-4-6-4a4 4 0 1 0 0 8c2 0 4-1.33 6-4Zm0 0c2 2.67 4 4 6 4a4 4 0 0 0 0-8c-2 0-4 1.33-6 4Z"/></svg><span>Acesso vitalício ao material principal e bônus</span></li>
             <li><span class="plan-arrow" aria-hidden="true">➜</span><span>Tudo do pacote básico</span></li>
           </ul>
           <div class="plan-bonus-box">
@@ -644,8 +643,10 @@
     .plan-excl li{font-size:14px}
     .plan-buy{font-size:18px;padding:16px 32px}
     .best-tag{font-size:12px;padding:6px 20px}
-    .plan-bonus-item{padding:14px 16px;font-size:14px}
-    .dz-ic-wrap{width:84px;height:84px;border-width:4px}
+    .plan-bonus-box .lbl{font-size:14.5px}
+    .plan-bonus-box .lbl .emoji-gift{font-size:21px}
+    .plan-bonus-item{padding:16px 18px;font-size:15.5px}
+    .dz-ic-wrap{width:92px;height:92px;border-width:4px}
     #testimonials-section{padding:64px 0}
     #testimonials-section h2{font-size:48px}
     #testimonials-section .sub{font-size:18px;margin-bottom:40px}
@@ -718,7 +719,7 @@
     #plan-complete-card h3{margin-top:14px}
     #plan-complete-card .dz-plan-img img{height:186px;height:min(186px,22svh);max-width:100%}
     #plan-complete-card .plan-div{margin:5px 0}
-    #plan-complete-card .plan-bonus-box{padding:8px 11px;margin-bottom:7px}
+    #plan-complete-card .plan-bonus-box{padding:11px 12px;margin-bottom:9px}
     .plan-list li .plan-arrow{font-size:16px}
     .plan-old{margin-top:3px;font-size:13px;line-height:1.25}
     .plan-price{font-size:40px;font-size:clamp(35px,5svh,42px);line-height:1.05;margin-bottom:2px}
@@ -734,12 +735,13 @@
     .plan-excl .lbl{font-size:10.5px;margin-bottom:5px;line-height:1.3}
     .plan-excl li{font-size:12px;line-height:1.3;gap:9px}
     .plan-excl .plan-list{gap:4px;margin-bottom:0}
-    .plan-bonus-box{padding:9px 11px;gap:6px;margin-bottom:8px;border-radius:14px}
-    .plan-bonus-box .lbl{font-size:11px;line-height:1.3;letter-spacing:0;gap:5px;white-space:nowrap}
-    #plan-bonus-list{display:grid!important;grid-template-columns:1fr 1fr;gap:6px!important}
-    .plan-bonus-item{padding:5px 8px;gap:8px;border-radius:12px;font-size:11.5px;line-height:1.2}
+    .plan-bonus-box{padding:11px 12px;gap:9px;margin-bottom:9px;border-radius:14px}
+    .plan-bonus-box .lbl{font-size:min(12.5px,3.2cqw);line-height:1.3;letter-spacing:-.03em;gap:6px;white-space:nowrap}
+    .plan-bonus-box .lbl .emoji-gift{font-size:1.45em}
+    #plan-bonus-list{display:grid!important;grid-template-columns:1fr 1fr;gap:8px!important}
+    .plan-bonus-item{padding:6px 9px;gap:9px;border-radius:12px;font-size:12.5px;line-height:1.25}
     .plan-bonus-item:last-child{grid-column:1/-1}
-    .dz-ic-wrap{width:40px;height:40px;border-width:2px}
+    .dz-ic-wrap{width:48px;height:48px;border-width:2px}
     .plan-buy{padding:16px;font-size:16px;line-height:1.5;border-radius:16px}
     .best-tag{top:-13px;font-size:11px;padding:5px 16px}
   }
@@ -795,7 +797,7 @@
   }).join("");
 
   $("#plan-bonus-list").innerHTML=bonus.map(function(b,i){
-    return '<div class="plan-bonus-item"><span class="dz-ic-wrap"><img src="'+IMG[b.img]+'" alt="Mockup: '+b.title+'" width="72" height="72" loading="lazy"></span><span>'+b.title+'</span></div>';
+    return '<div class="plan-bonus-item"><span class="dz-ic-wrap"><img src="'+IMG[b.img]+'" alt="Mockup: '+b.title+'" width="80" height="80" loading="lazy"></span><span>'+b.title+'</span></div>';
   }).join("");
 
   /* depoimentos: loop automático passando para a esquerda; clicar/segurar pausa, soltar retoma.
